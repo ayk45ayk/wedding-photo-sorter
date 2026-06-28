@@ -1,0 +1,19 @@
+# Installed by setup.ps1. Torch is installed separately (CUDA build) in setup.ps1.
+pillow
+pillow-heif
+imagehash
+opencv-python
+numpy
+tqdm
+open_clip_torch
+ftfy
+regex
+mediapipe
+# Face recognition (Stage 3b). onnxruntime-gpu uses the RTX 3050; swap for
+# plain onnxruntime if you want CPU-only.
+insightface
+onnxruntime-gpu
+# RAW support (Stage 0)
+rawpy
+# Local review GUI (review_app.py)
+gradio
